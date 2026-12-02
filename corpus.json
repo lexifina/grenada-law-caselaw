@@ -1,0 +1,11 @@
+{
+  "path": "grenada/national/caselaw",
+  "name": "Grenada: case law",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "gd/national/caselaw",
+  "coverage": "694 judgments of the High Court, the Eastern Caribbean Court of Appeal and the Privy Council (appeals from Grenada), one file and one commit each, dated the day of judgment",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the judgments are reused under are in LICENSE."
+}

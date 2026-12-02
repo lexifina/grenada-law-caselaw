@@ -1,0 +1,3 @@
+# How this repository was made
+
+Built by Lexifina's gdcaselaw scripts: fetch.py reads every Grenada entry (category 36) of the Eastern Caribbean Supreme Court judgments site through its WordPress API (/wp-json/wp/v2/posts?categories=36), at a paced rate; where the site serves no text it downloads the linked judgment PDF and keeps its text layer (pdftotext; the PDF is deleted); Privy Council judgments on appeal from Grenada come from jcpc.uk. build.py writes one file and one commit per judgment in date-of-judgment order and leaves out protected matters. To check a decision, open the URL in its `Source:` trailer.
